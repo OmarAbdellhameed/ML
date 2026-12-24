@@ -1,0 +1,5 @@
+{
+    "model__upper_threshold": 1.25,
+    "model__lower_threshold": 0.95,
+    "model__fit_intercept": true
+}

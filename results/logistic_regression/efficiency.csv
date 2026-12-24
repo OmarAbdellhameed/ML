@@ -1,0 +1,2 @@
+model,tuning_time_seconds,training_time_seconds,model_size_kb,inference_ms_per_sample,inference_std_ms
+logistic_regression,8.826096099999631,0.07542279999870516,3.701171875,0.0012263157893692934,0.00010693260225684872
