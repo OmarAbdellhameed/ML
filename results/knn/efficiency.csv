@@ -1,0 +1,2 @@
+model,tuning_time_seconds,training_time_seconds,model_size_kb,inference_ms_per_sample,inference_std_ms
+knn,74.517884283,0.02619668299999489,975.6787109375,0.11763797434210083,0.001202296993516242
